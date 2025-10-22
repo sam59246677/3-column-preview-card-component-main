@@ -1,0 +1,19 @@
+/* تنظیمات پایه و متغیرها */
+:root {
+  font-size: 62.5%; /* 1rem = 10px */
+
+  /* رنگ‌ها */
+  --clr-gold: hsl(31, 77%, 52%);
+  --clr-cyan: hsl(184, 100%, 22%);
+  --clr-darkcyan: hsl(179, 100%, 13%);
+  --clr-gray: hsl(0, 0%, 95%);
+  --clr-white-trans: hsla(0, 0%, 100%, 0.75);
+
+  /* فونت‌ها */
+  --ff-title: 'Big Shoulders Display', sans-serif;
+  --ff-body: 'Lexend Deca', sans-serif;
+
+  /* ابعاد */
+  --radius: 0.8rem;
+  --padding: 4rem;
+}
